@@ -21,3 +21,7 @@ AI/SpeciesList_CountryPanamaCostaRica_TaxaInsecta_doi.org10.15468dl.epzeza.pt
 AI/SpeciesList_CountryPanamaCostaRica_TaxaInsecta_doi.org10.15468dl.6nxkw6.pt
 AI/Donald_specieslist_doi.org10.15468dl.6nxkw6.pt
 AI/Donald_specieslist_doi.org10.15468dl.6nxkw6.csv
+
+# OS metadata
+.DS_Store
+Thumbs.db
